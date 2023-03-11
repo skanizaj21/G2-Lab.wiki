@@ -3,5 +3,5 @@ Sustav s kojim bi program morao biti povezan je Studomat i Moodle. Sa Studomatom
 
 # 2.2 Funkcije proizvoda 
 Glavne funkcije su:
-* Sustav za prijavu
+          * Sustav za prijavu
 
